@@ -1,0 +1,9 @@
+name: cns
+version: 0.1.0
+description: "CNS — durable structured memory, orientation, and transcripts via the CNS companion MCP surface."
+pip_dependencies:
+  - mcp
+requires_env: []
+hooks:
+  - on_memory_write
+  - on_session_switch
